@@ -12,7 +12,7 @@ public interface UserService {
 
     User updateUser(Long userId, UpdateUserRequest user);
 
-    void deleteUser(Long userId);
+    void deleteUser(Long userId, String currentUsername);
 
     User getUserById(Long userId);
 
@@ -20,5 +20,7 @@ public interface UserService {
 
     List<User> getUsersByRole(Role role);
 
-    // Potentially add methods for password reset, enabling/disabling users etc.
+    User findByUsername(String username);
+
+    User updateProfile(Long userId, String username, String firstName, String lastName, Long sectorId);
 }

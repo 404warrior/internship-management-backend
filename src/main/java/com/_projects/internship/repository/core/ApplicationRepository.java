@@ -11,5 +11,6 @@ public interface ApplicationRepository extends JpaRepository<Application, Long> 
     List<Application> findByOfferCompanyId(Long companyId);
     List<Application> findByOfferId(Long offerId);
     boolean existsByStudentIdAndOfferId(Long studentId, Long offerId);
-
+    
+    boolean existsByStudentIdAndOfferCompanyId(Long studentId, Long companyId);
 }
